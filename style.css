@@ -34,10 +34,9 @@ header{
         min-width: 290px;
         flex-shrink: 0;
         flex-grow: 1;
-        background-color: white
-        padding: 20px;
-        padding-bottom: 60px;
+        background-color: white;
         border-radius: 1rem;
+        padding-bottom: 50px;
         box-shadow: 1px 1px 2px 2px rgba(0, 0, 0, 0.139);
         
     }
@@ -65,7 +64,7 @@ header{
         font-size: 15px;
 
         span {
-            background-color: rgb(184, 165, 165);
+            background-color: rgb(198, 182, 182);
             padding: 5px;
             border-radius: 0.5rem;
         }
@@ -76,7 +75,7 @@ header{
 
 .plan {
     margin: 15px;
-    background-color: rgb(48, 48, 236);
+    background-color: rgb(79, 16, 188);
     padding: 10px 50px;
     border-radius: 0.5rem;
     color: white;
@@ -89,4 +88,24 @@ header{
     padding-top: 10px;
     
     
+}
+
+.card_central{
+        min-width: 290px;
+        flex-shrink: 0;
+        flex-grow: 1;
+        background-color: rgb(79, 16, 188);
+        border-radius: 1rem;
+        padding-bottom: 50px;
+        box-shadow: 1px 1px 2px 2px rgba(0, 0, 0, 0.139);
+        color: white;
+
+        .plan_professional{
+            margin: 15px;
+    background-color: white;
+    padding: 10px 50px;
+    border-radius: 0.5rem;
+    color:  rgb(44, 3, 116);
+        }
+
 }
